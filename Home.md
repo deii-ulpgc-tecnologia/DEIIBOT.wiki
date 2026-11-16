@@ -12,7 +12,7 @@ Se crea un bot de discord inspirado en la mascota de la DEII
 
 ## Índice de contenidos
 
-* Crear el administrador de configuración #2
+* [[Crear el administrador de configuración #2]]
 
 ---
 
